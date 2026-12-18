@@ -20,11 +20,5 @@ You need your own copy of Slay the Spire 2. No game assets are included in this 
 - Elite and boss mid-fight music changes are not implemented
 - Multiplayer-only cards are left out
 
-## Building
-See [docs/BUILDING.md](docs/BUILDING.md). In short: install BlocksDS, extract the data and art from
-your own game files with the tools in `tools/`, then run `make`.
-
-Core tests (PC, gcc): `make -C tests`
-
 ## Licence
-Code and tools: MIT (see LICENSE). Slay the Spire 2 and everything extracted from it belong to Mega Crit.
+Code and tools: MIT (see LICENSE). Slay the Spire 2 and everything from it belong to Mega Crit.
