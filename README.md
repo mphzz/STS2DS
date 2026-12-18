@@ -4,7 +4,7 @@ A fan port of *Slay the Spire 2* (Early Access v0.111.1) to the Nintendo DS, wri
  
 > **Unofficial.** This is a fan project, not affiliated with or endorsed by Mega Crit. It was made out of love for the game. If you enjoy it, please buy and support [Slay the Spire 2](https://store.steampowered.com/app/2868840/Slay_the_Spire_2/).
  
-![Slay the Spire 2 DS](docs/screenshot.png)
+![Slay the Spire 2 DS](screenshot.png)
  
 ## Credits
  
@@ -24,19 +24,11 @@ A fan port of *Slay the Spire 2* (Early Access v0.111.1) to the Nintendo DS, wri
 | Acts | Overgrowth or Underdocks, then Hive and Glory, with bosses, elites and Ancients |
 | Ascension | A0 to A10 |
  
-- Rules are ported from the game's own code and text, not from memory.
-- Top screen is the battlefield, bottom screen is your hand and the touch map.
-- Defect orbs sit in an arc over the character, front orb on the right, as in the game.
-- Music and voice lines come from the game and change with the room, the boss and the Ancient.
-- Separate music and sound-effect volume in Settings (START on the title screen).
-- Autosave at Ancients and on the map, with Continue.
- 
 **Not in yet:**
 - Epochs and unlocks (everything is available from the start)
 - Maps match the game's rules but not its layout for the same seed
 - Elite and boss mid-fight music changes
-- Multiplayer-only cards
-- A few rare card interactions are approximate (Feral, Free Power, chained Storm and Subroutine autoplays)
+- Multiplayer-only cards (obviously)
  
 ## Installing
  
@@ -45,8 +37,6 @@ You need a ROM built from your own copy of the game (see below), or a release RO
 1. Copy `sts2ds.nds` to your flashcart's SD card, or open it in an emulator.
 2. Run it. Saves and settings are written to the SD card (`s2prefs.dat` and the save files), so keep the card writable.
 3. On a flashcart, use one that supports DLDI. The music and voices are read from inside the ROM.
- 
-Tested in an emulator only. It has **not** been tested on real DS, DSi or 3DS hardware yet. Reports are welcome.
  
 ## Controls
  
@@ -66,12 +56,6 @@ Tested in an emulator only. It has **not** been tested on real DS, DSi or 3DS ha
 | Combat | START | Relics and potions |
 | Anywhere | B | Close or go back |
  
-## Building
- 
-Generated files and the game's art, music and data are **not** in this repository. They are made from your own copy of the game.
-See [docs/BUILDING.md](docs/BUILDING.md).
- 
-Core tests (PC, gcc): `make -C tests`
  
 ## License
  
